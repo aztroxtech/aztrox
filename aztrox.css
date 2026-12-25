@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap');
+:root {
+  --at-ink: #080F24;
+  --at-blue: #5872FF;
+  --at-mint: #43E8CA;
+  --at-action: #354DD4;
+  --at-cloud: #F5F7FD;
+  --at-white: #FFFFFF;
+  --at-slate: #49566E;
+  --at-panel: #172340;
+  --at-display: 'Space Grotesk', Arial, sans-serif;
+  --at-body: 'Inter', Arial, sans-serif;
+}
+.at-heading {font:700 clamp(32px,5vw,64px)/1.08 var(--at-display);letter-spacing:-.035em}
+.at-body {font:400 16px/1.6 var(--at-body)}
+.at-button {background:var(--at-action);color:white;padding:14px 22px;border:0;border-radius:9px;font:600 16px var(--at-body)}
+.at-dark .at-button {background:var(--at-mint);color:var(--at-ink)}
